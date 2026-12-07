@@ -1,0 +1,36 @@
+Column Name,Description,Data Type,Unique Values
+Age,Employee age,int64,43
+Attrition,Whether employee left the company,object,2
+BusinessTravel,Frequency of business travel,object,3
+DailyRate,Daily salary rate,int64,886
+Department,Employee department,object,3
+DistanceFromHome,Distance from home to workplace,int64,29
+Education,Employee education level,int64,5
+EducationField,Employee education field,object,6
+EmployeeCount,Employee count,int64,1
+EmployeeNumber,Unique employee number,int64,1470
+EnvironmentSatisfaction,Satisfaction with work environment,int64,4
+Gender,Employee gender,object,2
+HourlyRate,Employee hourly rate,int64,71
+JobInvolvement,Level of job involvement,int64,4
+JobLevel,Employee job level,int64,5
+JobRole,Employee job role,object,9
+JobSatisfaction,Employee job satisfaction,int64,4
+MaritalStatus,Employee marital status,object,3
+MonthlyIncome,Employee monthly income,int64,1349
+MonthlyRate,Employee monthly rate,int64,1427
+NumCompaniesWorked,Number of companies previously worked,int64,10
+Over18,Whether employee is above 18,object,1
+OverTime,Whether employee works overtime,object,2
+PercentSalaryHike,Percentage of salary increase,int64,15
+PerformanceRating,Employee performance rating,int64,2
+RelationshipSatisfaction,Relationship satisfaction level,int64,4
+StandardHours,Standard working hours,int64,1
+StockOptionLevel,Stock option level,int64,4
+TotalWorkingYears,Total working experience,int64,40
+TrainingTimesLastYear,Training sessions last year,int64,7
+WorkLifeBalance,Work-life balance rating,int64,4
+YearsAtCompany,Years spent at current company,int64,37
+YearsInCurrentRole,Years in current job role,int64,19
+YearsSinceLastPromotion,Years since last promotion,int64,16
+YearsWithCurrManager,Years with current manager,int64,18
